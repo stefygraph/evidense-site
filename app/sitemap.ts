@@ -1,3 +1,4 @@
+import { CASES, EXPERIENCE_PATH, casePath } from "@/lib/experience";
 import { getAllInsights } from "@/lib/insights";
 import { HREFLANG, SPONSORING_MACHINE_PATHS, type LabsLocale } from "@/lib/labs";
 import {
@@ -14,6 +15,9 @@ export default function sitemap() {
   return [
     { url: `${baseUrl}/`, lastModified: new Date() },
     { url: `${baseUrl}/about`, lastModified: new Date() },
+    // "From experience": hub and four cases (English only).
+    { url: `${baseUrl}${EXPERIENCE_PATH}`, lastModified: new Date() },
+    ...CASES.map((c) => ({ url: `${baseUrl}${casePath(c.slug)}`, lastModified: new Date() })),
     // The Briefing index in English and French, listed as translations.
     ...["/insights", "/fr/insights"].map((path) => ({
       url: `${baseUrl}${path}`,

@@ -1,15 +1,20 @@
 // Section 5. The reader self-identifies. Mobile first: most LinkedIn
-// traffic is mobile, so the cards stack and stay scannable.
-const SITUATIONS = [
+// traffic is mobile, so the cards stack and stay scannable. Three cards
+// link to the matching "From experience" case; "pay for exposure" has none.
+import Link from "next/link";
+
+const SITUATIONS: { title: string; body: string; tag: string; experience?: string }[] = [
   {
     title: "Your audience has grown faster than your revenue.",
     body: "The reach is real. The commercial return has not followed, and nobody can say precisely why.",
     tag: "Federations, leagues, clubs, rights holders",
+    experience: "/experience/audience-to-revenue",
   },
   {
     title: "You are about to commit capital.",
     body: "A property, a team or a sporttech target needs a view on upside, risk and durability that an investment committee will accept.",
     tag: "Investors, funds, family offices, acquirers",
+    experience: "/experience/media-partner-model",
   },
   {
     title: "You are being asked to pay for exposure.",
@@ -20,6 +25,7 @@ const SITUATIONS = [
     title: "A decision is due and the room is split.",
     body: "A congress, a budget cycle or a rights renewal is coming, and the internal view will not converge on its own.",
     tag: "Federations and institutional bodies",
+    experience: "/experience/strategy-the-institution-can-carry",
   },
 ];
 
@@ -42,6 +48,14 @@ export default function FourSituations() {
             <p className="font-sans text-xs uppercase tracking-[0.12em] font-medium text-[var(--color-moss)] brightness-125 mt-auto">
               {s.tag}
             </p>
+            {s.experience && (
+              <Link
+                href={s.experience}
+                className="mt-5 self-start font-sans text-sm text-foreground/80 border-b border-foreground/30 pb-0.5 hover:text-foreground hover:border-foreground transition-colors"
+              >
+                How I handled this from the inside &rarr;
+              </Link>
+            )}
           </div>
         ))}
       </div>

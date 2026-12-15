@@ -37,8 +37,8 @@ export default function Founder() {
               Nine years at UEFA. Eleven at the FEI, the international federation for equestrian
               sport, latterly as Head of Digital and then Head of Content and Platform Management,
               where I built and ran one of the strongest digital operations in Olympic sport,
-              turning the federation into its own media platform and growing its owned audience
-              from 351,000 to 5.3 million.
+              turning the federation into its own media platform. I led the digital team as the
+              federation&apos;s owned audience grew from 351,000 to 5.3 million.
             </p>
             <p className="text-foreground font-normal">
               I have defended the budget, briefed the board and lived with the consequences. That
@@ -74,12 +74,20 @@ export default function Founder() {
               .
             </p>
           </div>
-          <Link
-            href="/about"
-            className="inline-block mt-8 font-sans text-sm font-medium text-foreground border-b border-foreground/40 pb-1 hover:border-foreground transition-colors"
-          >
-            More about how I work &rarr;
-          </Link>
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4">
+            <Link
+              href="/about"
+              className="inline-block font-sans text-sm font-medium text-foreground border-b border-foreground/40 pb-1 hover:border-foreground transition-colors"
+            >
+              More about how I work &rarr;
+            </Link>
+            <Link
+              href="/experience"
+              className="inline-block font-sans text-sm font-medium text-foreground border-b border-foreground/40 pb-1 hover:border-foreground transition-colors"
+            >
+              Four decisions I made from the inside &rarr;
+            </Link>
+          </div>
         </div>
       </div>
     </section>
