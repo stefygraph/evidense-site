@@ -29,9 +29,9 @@ The differentiator: consultants have the models but have never carried a decisio
 
 Four decisions Stéphane Schwander made or led inside an Olympic international federation, each told as the decision a client faces, with how EvidenSe helps today (hub: https://www.evidense.io/experience).
 
-- [Turning an audience into revenue](https://www.evidense.io/experience/audience-to-revenue): building a media business a brand can buy into; owned media, branded content, pricing and rules for paid content.
-- [Agency, in-house, or a strategic media partner](https://www.evidense.io/experience/media-partner-model): content production models, a federation holding equity in its media partner, governance of a dedicated team.
-- [Choosing a digital platform, and the partner who builds it](https://www.evidense.io/experience/platform-and-partner-selection): platform choice, tenders, total cost of ownership.
+- [Turning an audience into revenue](https://www.evidense.io/experience/audience-to-revenue): building a media business a brand can buy into; turning an audience into known customers, offers measured on a change in behaviour for the partner rather than reach, branded content, rules for paid content.
+- [Agency, in-house, or a strategic media partner](https://www.evidense.io/experience/media-partner-model): content production models (agency, in-house, pool of freelancers, dedicated partner team), a federation holding equity in its media partner, steering committee and open books, automation and AI adoption in content teams.
+- [Choosing a digital platform, and the partner who builds it](https://www.evidense.io/experience/platform-and-partner-selection): platform choice, headless CMS (proprietary or open source), tenders, UX as its own stream, content scope, partners in the site structure, running costs and total cost of ownership.
 - [A strategy the institution can carry](https://www.evidense.io/experience/strategy-the-institution-can-carry): strategy cycles, what to stop, aligning a federation behind a plan.
 
 ## EvidenSe Sport Attention Index

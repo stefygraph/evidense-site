@@ -49,8 +49,9 @@ export const CASES: Case[] = [
     ],
     learned: [
       "A sponsor buying a logo and a partner buying audience and content are two different products. Each needs its own offer, its own sale and its own reporting.",
-      "The media inventory has to be built: formats, guaranteed audience, calendar, and a report after every campaign. No report, no renewal.",
-      "Price follows qualified audience, not follower numbers.",
+      "Reach is not what a partner buys. The goal is to turn an audience into known customers: people you can identify, with their consent, and reach again on your own channels.",
+      "Then show that you change their behaviour in the partner's favour: sign-ups, trials, visits, purchases. That is what the price should follow, not followers or impressions.",
+      "The media inventory has to be built: formats, a defined target, a calendar, and a report after every campaign on what changed for the partner. No report, no renewal.",
       "Paid content needs clear rules: who decides what can be sold, and how it is labelled.",
       "Check existing rights first. Sponsors, event organisers and rights holders may already own part of what you want to sell.",
     ],
@@ -61,7 +62,7 @@ export const CASES: Case[] = [
     ],
     help: {
       intro:
-        "A Decision Sprint on your owned media. We review your audience and inventory, map the rights and possible conflicts, shape a packaged offer with formats and reporting, set rules for paid content, and build a first list of brands to approach. Usually three to four weeks.",
+        "A Decision Sprint on your owned media. We review your audience and inventory, map the rights and possible conflicts, shape a packaged offer with formats and reporting on outcomes for the partner, not reach, set rules for paid content, and build a first list of brands to approach. Usually three to four weeks.",
     },
     links: [
       SPRINT_LINK,
@@ -70,7 +71,7 @@ export const CASES: Case[] = [
     faq: [
       {
         q: "We have millions of followers. Is that enough to sell media?",
-        a: "Not on its own. Brands pay for an audience they can reach, measure and trust. Followers are a starting point; the work is to show who they are and what they do.",
+        a: "Not on its own. Followers are reach, and reach is not what a partner buys. Partners pay for people they can identify and for a change in what those people do: sign up, try, buy, come back. The work is to turn followers into known customers and to prove that change.",
       },
       {
         q: "Will branded content damage our editorial credibility?",
@@ -94,11 +95,14 @@ export const CASES: Case[] = [
     ],
     learned: [
       "Agency or in-house is not the only choice. A dedicated team at a partner keeps editorial control with you, while the partner carries the jobs, the equipment and the peaks of activity.",
+      "A pool of freelancers is another option. It is flexible, but it needs someone who truly runs the pool: availability, quality, briefs and rights. Without that person, expect surprises.",
       "An equity stake aligns interests. You are no longer only paying for a service.",
+      "A strategic partnership is more than a four-year contract. It needs a real steering committee, honest reporting and open books on costs and margins. Trust is built in the governance, not in the contract.",
       "It also gives you three roles at once: client, rights owner and shareholder. They can conflict, on prices or in tenders. Set clear rules on who decides, and in which role.",
       "Move step by step. Each switch replaces a supplier and carries a continuity risk.",
       "Write every role down. Without clear responsibilities, a dedicated team becomes just another agency.",
       "Name one owner on each side. On the federation side, this person sets priorities, signs off deliverables and filters internal requests.",
+      "Plan automation and AI into the operating model from the start: which tasks a tool handles, which a person checks, and how the team is trained. Adoption, not the tool, decides the gain.",
     ],
     matters: [
       "Agency costs are rising and turnaround is slow.",
@@ -108,7 +112,7 @@ export const CASES: Case[] = [
     help: {
       intro: "Two formats.",
       items: [
-        "A review of your content operations model, comparing agency, in-house and a dedicated partner team: costs, profiles, transition plan and governance.",
+        "A review of your content operations model, comparing agency, in-house, a pool of freelancers and a dedicated partner team: costs, profiles, transition plan and governance, including where automation and AI fit and how the team adopts them.",
         "If you are offered a stake in a platform or production company: an independent review of the deal, covering strategic fit, alignment of interests, conflicts between your roles, and exit options.",
       ],
     },
@@ -139,11 +143,15 @@ export const CASES: Case[] = [
     ],
     learned: [
       "A technology choice is first a choice about how you work: who publishes, how often, with which internal resources.",
+      "Today a headless CMS is usually the right base: content managed once, published everywhere. Proprietary and open source both have strengths and weaknesses, in licences, hosting, skills and lock-in. Assess them against your way of working, not by habit.",
       "A tender is won or lost in the brief. Fix weighted scoring criteria before you see the bids, or you will buy the best demo.",
-      "Look at the total cost over three to five years: licences, hosting, maintenance and dependence on the agency.",
+      "Running costs are always underestimated. Look at the total cost over three to five years: licences, hosting, maintenance and dependence on the agency.",
+      "Treat UX as its own stream, separate from development. In my experience it sits best with design. Otherwise the build decides what users need.",
+      "Organisations want more content than their visitors need. The result is a site with too many pages that are hardly read. Less is more, and it saves a large part of the budget.",
       "One homepage cannot serve fans, athletes, organisers, national federations and partners at once. Separating audiences is a strategic decision.",
-      "Plan space for partners in the structure of the site, not after launch.",
+      "Think about partners from the start: where does the site create value for them? Build the answer into the structure, not as banners added after launch.",
       "Decide who owns what after launch. That decides how well the site ages.",
+      "Decide early where automation and AI help the team that publishes: tagging, translation, versions for each channel. Plan the rules and the training, or the tools will not be adopted.",
     ],
     matters: [
       "Your site is outdated, or a rebuild is planned.",
@@ -152,7 +160,7 @@ export const CASES: Case[] = [
     ],
     help: {
       intro:
-        "Support on your side of the table through the whole selection: brief, way of working, scoring grid, shortlist, pitch sessions and a written recommendation. Or, before you publish the tender, a short decision note on what to ask for and what to avoid.",
+        "Support on your side of the table through the whole selection: brief, way of working, content scope sized to what visitors need, CMS options, scoring grid, shortlist, pitch sessions and a written recommendation, with a realistic running-cost budget. Or, before you publish the tender, a short decision note on what to ask for and what to avoid.",
     },
     links: [SPRINT_LINK],
     faq: [
