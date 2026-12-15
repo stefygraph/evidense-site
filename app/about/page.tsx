@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: "About Stéphane Schwander | EvidenSe",
   description:
-    "Twenty-five years across sport's institutions and start-ups: nine at UEFA, eleven at the FEI, an owned audience grown from 351,000 to 5.3 million. Why EvidenSe exists, and how the work is done.",
+    "Twenty-five years across sport's institutions and start-ups: nine at UEFA, eleven at the FEI, leading the digital team as the federation's owned audience grew from 351,000 to 5.3 million. Why EvidenSe exists, and how the work is done.",
 };
 
 // Career facts, dates and figures confirmed by Stéphane, August 2026.
@@ -100,8 +100,9 @@ export default function AboutPage() {
               not prove much else.
             </p>
             <p>
-              Over eleven years we turned the federation into its own media platform. The owned
-              audience grew from 351,000 to 5.3 million. We founded the FEI Media House, a joint
+              Over eleven years we turned the federation into its own media platform. I led the
+              digital team as the federation&apos;s owned audience grew from 351,000 to 5.3 million.
+              We founded the FEI Media House, a joint
               venture with ClipMyHorse.TV, so that production was something we controlled rather
               than access we had to request. And we built commercial inventory on those channels:
               the media offer booked over CHF 1 million in its first ten months, with seven
@@ -121,6 +122,14 @@ export default function AboutPage() {
               none of it survives unless the case can be defended in front of a board, a congress
               and a budget. I defended those budgets, briefed those boards and lived with the
               consequences.
+            </p>
+            <p>
+              <Link
+                href="/experience"
+                className="text-foreground border-b border-foreground/40 hover:border-foreground transition-colors"
+              >
+                Four decisions I made from the inside &rarr;
+              </Link>
             </p>
           </div>
         </section>

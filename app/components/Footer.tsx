@@ -52,9 +52,14 @@ export default function Footer() {
             (<Link href="/fr/insights" hrefLang="fr-CH" lang="fr-CH" className="hover:text-foreground transition-colors">en français</Link>)
           </span>
         </p>
-        <Link href="/insights" className="shrink-0 hover:text-foreground transition-colors underline underline-offset-4">
-          All notes
-        </Link>
+        <span className="shrink-0 flex gap-5">
+          <Link href="/insights" className="hover:text-foreground transition-colors underline underline-offset-4">
+            All notes
+          </Link>
+          <Link href="/experience" className="hover:text-foreground transition-colors underline underline-offset-4">
+            Experience
+          </Link>
+        </span>
       </div>
       <div className="mt-6 pt-6 border-t border-[var(--color-slate)]/40 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 text-sm font-sans font-light text-foreground/70">
         <p>
