@@ -163,14 +163,16 @@ export const BRISBANE_FIGURES = {
     caption: "Brisbane and the Brisbane River, seen from Bowen Terrace.",
   },
   lausanne: {
-    path: "2/2f/Si%C3%A8ge_CIO_et_ch%C3%A2teau_de_Vidy.jpg",
-    width: 1600,
-    height: 1067,
+    path: "5/59/Entr%C3%A9e_si%C3%A8ge_CIO.jpg",
+    width: 3712,
+    height: 5568,
     author: "Gzzz",
     licence: "CC BY-SA 4.0",
     licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    alt: "The headquarters of the International Olympic Committee next to the Château de Vidy in Lausanne",
-    caption: "The IOC headquarters at Vidy, Lausanne.",
+    alt: "The Olympic rings at the entrance of Olympic House, the IOC headquarters in Lausanne",
+    caption: "The entrance of Olympic House, the IOC headquarters in Lausanne.",
+    // Portrait original, shown in a 4:3 frame centred on the rings.
+    crop: { aspect: "4 / 3", position: "50% 47%" },
   },
 } as const;
 

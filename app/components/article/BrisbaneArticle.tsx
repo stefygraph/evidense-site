@@ -94,6 +94,7 @@ function Photo({
   sizes: string;
 }) {
   const f = BRISBANE_FIGURES[id];
+  const crop = "crop" in f ? f.crop : undefined;
   return (
     <figure className={className}>
       {/* Wikimedia Commons thumbnails at standard widths, served from Wikimedia's CDN. */}
@@ -109,6 +110,7 @@ function Photo({
         decoding="async"
         fetchPriority={priority ? "high" : "auto"}
         className={`block w-full h-auto bg-[var(--color-slate)]/20 ${imgClassName}`}
+        style={crop ? { aspectRatio: crop.aspect, objectFit: "cover", objectPosition: crop.position } : undefined}
       />
       <figcaption className="mt-3 font-sans text-xs md:text-[13px] font-light leading-relaxed text-foreground/55">
         {f.caption}{" "}
