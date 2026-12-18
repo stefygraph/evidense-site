@@ -7,6 +7,7 @@ import {
   LAUSANNE_VAUD_PUBLISHED,
   type ArticleLocale,
 } from "@/lib/articles/lausanne-vaud";
+import { BRISBANE, BRISBANE_ID, BRISBANE_META, BRISBANE_PATH, BRISBANE_PUBLISHED } from "@/lib/articles/brisbane-2032";
 
 // Long-form articles that live outside content/insights (their own
 // routes, several languages). /insights and /fr/insights read this list,
@@ -49,7 +50,20 @@ export function getLongReads(): LongRead[] {
       ])
     ),
   };
-  return [lausanneVaud].sort((a, b) => b.published.localeCompare(a.published));
+  // English only for now; the French version follows once the text is approved.
+  const brisbane: LongRead = {
+    id: BRISBANE_ID,
+    published: BRISBANE_PUBLISHED,
+    versions: {
+      en: {
+        path: BRISBANE_PATH,
+        title: BRISBANE.h1,
+        description: BRISBANE_META.description,
+        minutes: articleMinutes(BRISBANE_ID, "en"),
+      },
+    },
+  };
+  return [lausanneVaud, brisbane].sort((a, b) => b.published.localeCompare(a.published));
 }
 
 export function formatDate(iso: string, locale: ArticleLocale): string {

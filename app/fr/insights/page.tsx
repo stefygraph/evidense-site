@@ -43,7 +43,13 @@ const readLink =
 
 export default function FrenchBriefingPage() {
   const french = getLongReads().filter((r) => r.versions.fr);
-  const englishOnly = getAllInsights();
+  // Long reads not yet translated join the English-only notes, newest first.
+  const englishOnly = [
+    ...getLongReads()
+      .filter((r) => !r.versions.fr && r.versions.en)
+      .map((r) => ({ slug: r.id, href: r.versions.en!.path, title: r.versions.en!.title, date: r.published })),
+    ...getAllInsights().map((i) => ({ slug: String(i.slug), href: `/insights/${i.slug}`, title: i.title, date: i.date })),
+  ].sort((a, b) => b.date.localeCompare(a.date));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -144,7 +150,7 @@ export default function FrenchBriefingPage() {
                 {englishOnly.map((i) => (
                   <li key={i.slug} className="border-b border-[var(--color-slate)]/40">
                     <Link
-                      href={`/insights/${i.slug}`}
+                      href={i.href}
                       hrefLang="en"
                       className="group grid sm:grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-5 -mx-2 px-2 hover:bg-[var(--color-slate)]/10 transition-colors"
                     >

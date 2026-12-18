@@ -178,3 +178,26 @@ section[id] {
 .lv-source {
   scroll-margin-top: 6rem;
 }
+
+/* Long reads: third-level headings and numbered lists in the body. */
+.lv-prose > h3 {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--foreground);
+  margin: 2rem 0 0.75rem;
+}
+.lv-prose > ol {
+  margin: 0 0 1.75rem;
+  padding-left: 1.5rem;
+  list-style: decimal;
+}
+.lv-prose > ol > li {
+  margin-bottom: 0.75rem;
+  padding-left: 0.25rem;
+}
+.lv-prose > ol > li::marker {
+  color: var(--color-moss);
+  font-weight: 600;
+}

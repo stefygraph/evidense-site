@@ -7,6 +7,7 @@ import {
   LAUSANNE_VAUD_PATHS,
   type ArticleLocale,
 } from "@/lib/articles/lausanne-vaud";
+import { BRISBANE_MODIFIED, BRISBANE_PATH } from "@/lib/articles/brisbane-2032";
 
 export default function sitemap() {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.evidense.io";
@@ -54,6 +55,8 @@ export default function sitemap() {
         ),
       },
     })),
+    // Long read in English only for now.
+    { url: `${baseUrl}${BRISBANE_PATH}`, lastModified: BRISBANE_MODIFIED },
     ...insights.map((i) => ({
       url: `${baseUrl}/insights/${i.slug}`,
       lastModified: i.date,
