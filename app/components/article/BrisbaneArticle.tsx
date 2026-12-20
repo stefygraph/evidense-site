@@ -377,7 +377,7 @@ function jsonLd(c: BrisbaneContent, toc: { id: string; title: string }[]) {
         publisher: { "@id": `${SITE_URL}/#organization` },
         isPartOf: { "@id": `${SITE_URL}/#website` },
         about: [
-          { "@type": "SportsEvent", name: c.about.event, sameAs: "https://www.wikidata.org/wiki/Q31039462" },
+          { "@type": "Thing", name: c.about.event, sameAs: "https://www.wikidata.org/wiki/Q31039462" },
           { "@type": "SportsOrganization", name: c.about.ioc, sameAs: "https://www.wikidata.org/wiki/Q40970" },
         ],
         articleSection: toc.map((s) => s.title),
