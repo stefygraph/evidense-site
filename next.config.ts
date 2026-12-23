@@ -1,6 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      // Year-end greeting: a self-contained static page in public/2026,
+      // outside the app layout (no analytics, not in the sitemap).
+      { source: "/2026", destination: "/2026/index.html" },
+    ];
+  },
   async redirects() {
     return [
       // Placeholder note removed from The Briefing (it was a template, not
