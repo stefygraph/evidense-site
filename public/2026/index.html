@@ -98,6 +98,8 @@ h1.f span{display:block}
 #nav button:hover i{background:var(--mist)}
 #nav button.cur i{background:var(--warm-light);height:2px;margin-top:-.5px}
 #hint{position:absolute;right:72px;top:64px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
+#stage:not(.p) #s2 .txt{width:604px}
+#stage:not(.p) #s2 .sub{max-width:520px}
 @media (hover:none){#hint{display:none}.il text{font-size:16px;letter-spacing:1.6px}}
 </style>
 
@@ -105,48 +107,42 @@ h1.f span{display:block}
 
 <section class="scene" id="s1">
   <div class="eyebrow">01 // Year in review</div>
-  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">A year of better decisions.</h1><p class="sub fx" style="--t:1.1s">A short look back.</p></div>
+  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">A year of better decisions.</h1><p class="sub fx" style="--t:1.1s">Better decisions under pressure.</p></div>
   <div class="viz" data-viz="cover"></div>
 </section>
 
 <section class="scene" id="s2">
   <div class="eyebrow">02 // Sport Attention Index</div>
-  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Over 40 federations. Ranked every month.</h1><p class="sub fx" style="--t:1.1s">Published at index.evidense.io.</p></div>
+  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Over 40 federations. Ranked every month.</h1><p class="sub fx" style="--t:1.1s">Read across 16 languages. Published at index.evidense.io.</p></div>
   <div class="viz" data-viz="bars"></div>
 </section>
 
 <section class="scene" id="s3">
-  <div class="eyebrow">03 // Evidence</div>
-  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Many sports. One lens.</h1><p class="sub fx" style="--t:1.1s">Attention read across 16 languages.</p></div>
-  <div class="viz" data-viz="sports"></div>
-</section>
-
-<section class="scene" id="s4">
-  <div class="eyebrow">04 // In the room</div>
-  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Clubs, federations, SMEs and students.</h1><p class="sub fx" style="--t:1.1s">Advice, study, training and teaching.</p></div>
-  <div class="viz" data-viz="fans"></div>
-</section>
-
-<section class="scene" id="s5">
-  <div class="eyebrow">05 // Locations</div>
-  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">On the move.</h1><p class="sub fx" style="--t:1.1s">Seven places in 2026.</p></div>
-  <div class="viz" data-viz="travel"></div>
-</section>
-
-<section class="scene" id="s6">
-  <div class="eyebrow">06 // For clubs</div>
-  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Sponsoring Machine.</h1><p class="sub fx" style="--t:1.1s">Helping sports clubs structure their sponsorship.</p><a class="url fx" style="--t:1.5s" href="https://sponsoring-machine.evidense.io" target="_blank" rel="noopener">sponsoring-machine.evidense.io</a></div>
-  <div class="viz" data-viz="jersey"></div>
-</section>
-
-<section class="scene" id="s7">
-  <div class="eyebrow">07 // Our approach</div>
+  <div class="eyebrow">03 // Our approach</div>
   <div class="txt"><div class="rule"></div><h1 class="f fx" style="--t:.5s"><span>Modelling processes the evidence.</span><span style="margin-top:18px">Senior judgement turns it into the decision.</span></h1></div>
   <div class="viz" data-viz="venn"></div>
 </section>
 
-<section class="scene" id="s8">
-  <div class="eyebrow">08 // 2027</div>
+<section class="scene" id="s4">
+  <div class="eyebrow">04 // In the room</div>
+  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Decisions made with federations, clubs and brands.</h1><p class="sub fx" style="--t:1.1s">Advice, study, training and teaching.</p></div>
+  <div class="viz" data-viz="fans"></div>
+</section>
+
+<section class="scene" id="s5">
+  <div class="eyebrow">05 // For clubs</div>
+  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">Sponsoring Machine.</h1><p class="sub fx" style="--t:1.1s">Helping sports clubs structure their sponsorship.</p><a class="url fx" style="--t:1.5s" href="https://sponsoring-machine.evidense.io" target="_blank" rel="noopener">sponsoring-machine.evidense.io</a></div>
+  <div class="viz" data-viz="jersey"></div>
+</section>
+
+<section class="scene" id="s6">
+  <div class="eyebrow">06 // Locations</div>
+  <div class="txt"><div class="rule"></div><h1 class="fx" style="--t:.5s">On the move.</h1><p class="sub fx" style="--t:1.1s">Seven places in 2026.</p></div>
+  <div class="viz" data-viz="travel"></div>
+</section>
+
+<section class="scene" id="s7">
+  <div class="eyebrow">07 // 2027</div>
   <div class="txt close"><div class="rule"></div><h1 class="fx" style="--t:.5s">Thank you.</h1><p class="sub fx" style="--t:1.1s">Wishing you a clear and steady 2027.</p></div>
   <div class="sign fx" style="--t:1.8s"><b>Stéphane Schwander</b>EvidenSe<br><a href="mailto:stephane@evidense.io">stephane@evidense.io</a></div>
   <div class="viz" data-viz="cover-static"></div>
@@ -344,7 +340,7 @@ h1.f span{display:block}
 
   /* player */
   var stage=document.getElementById('stage'),scenes=[].slice.call(document.querySelectorAll('.scene')),nav=document.getElementById('nav');
-  var dur=[7000,9500,9500,9500,9500,9500,10000,9500],cur=-1,timer=null,paused=false,cleanups={};
+  var dur=[7000,9500,10500,9500,9500,9000,9500],cur=-1,timer=null,paused=false,cleanups={};
   function fit(){var p=innerHeight>innerWidth*1.05;stage.classList.toggle('p',p);var W=p?720:1280,H=p?Math.max(1280,Math.min(1640,Math.round(720*innerHeight/innerWidth))):720;stage.style.setProperty('--e',(p?H-1280:0)+'px');stage.style.transform='scale('+Math.min(innerWidth/W,innerHeight/H)+')'}
   addEventListener('resize',fit);fit();
   scenes.forEach(function(_,i){var b=document.createElement('button');b.setAttribute('aria-label','Scene '+(i+1));b.innerHTML='<i></i>';b.onclick=function(e){e.stopPropagation();go(i)};nav.appendChild(b)});
